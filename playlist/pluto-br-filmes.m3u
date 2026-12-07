@@ -9934,11 +9934,11 @@ https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6124e921e347810013280575.m3u
 #EXTINF:-1 tvg-id="5ff35879042d2a001a20ae95" tvg-logo="https://images.pluto.tv/episodes/5ff35879042d2a001a20ae95/screenshot16_9_1769798528829.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Era de Ouro do Cinema" content-type="video",O Demônio da Algéria
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5ff35879042d2a001a20ae95.m3u8
 #EXTSIZE:medium
-#EXTINF:-1 tvg-id="602e955f558c290014f902bb" tvg-logo="https://images.pluto.tv/episodes/602e955f558c290014f902bb/screenshot16_9.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Era de Ouro do Cinema" content-type="video",O Lobisomem
-https://pluto-br-ssiptv.bepigaucho.workers.dev/play/602e955f558c290014f902bb.m3u8
-#EXTSIZE:medium
 #EXTINF:-1 tvg-id="602e9561558c290014f902e9" tvg-logo="https://images.pluto.tv/episodes/602e9561558c290014f902e9/screenshot16_9_1769822642063.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Era de Ouro do Cinema" content-type="video",O Diabo Branco
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/602e9561558c290014f902e9.m3u8
+#EXTSIZE:medium
+#EXTINF:-1 tvg-id="602e955f558c290014f902bb" tvg-logo="https://images.pluto.tv/episodes/602e955f558c290014f902bb/screenshot16_9.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Era de Ouro do Cinema" content-type="video",O Lobisomem
+https://pluto-br-ssiptv.bepigaucho.workers.dev/play/602e955f558c290014f902bb.m3u8
 #EXTSIZE:medium
 #EXTINF:-1 tvg-id="602e9579558c290014f9051f" tvg-logo="https://images.pluto.tv/episodes/602e9579558c290014f9051f/screenshot16_9.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Era de Ouro do Cinema" content-type="video",O Mundo Odeia-me
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/602e9579558c290014f9051f.m3u8
@@ -10881,24 +10881,3 @@ https://pluto-br-ssiptv.bepigaucho.workers.dev/play/60589eb38fe583001a4d0edb.m3u
 #EXTSIZE:medium
 #EXTINF:-1 tvg-id="60589eb98fe583001a4d0f11" tvg-logo="https://images.pluto.tv/episodes/60589eb98fe583001a4d0f11/screenshot16_9_1769719322289.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Franquia Sexta-Feira 13" content-type="video",Sexta-Feira 13 - Parte 8: Jason Ataca Nova York
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/60589eb98fe583001a4d0f11.m3u8
-#EXTSIZE:medium
-#EXTINF:-1 tvg-id="6b105ca5b35c4d53420384b7" tvg-logo="https://images.pluto.tv/episodes/6b105ca5b35c4d53420384b7/screenshot16_9_1796234410461.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="UFC Arábia Saudita - Dia 5  no Paramount+" content-type="video",Sharabutdin Magomedov vs. Bruno Silva (UFC 294: Makhachev vs. Volkanovski 2 - Prelims) (Português)
-https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6b105ca5b35c4d53420384b7.m3u8
-#EXTSIZE:medium
-#EXTINF:-1 tvg-id="6b102e42d6b969b421a499ee" tvg-logo="https://images.pluto.tv/episodes/6b102e42d6b969b421a499ee/screenshot16_9_1796222531326.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="UFC Arábia Saudita - Dia 5  no Paramount+" content-type="video",Muhammad Mokaev vs. Jafel Filho (UFC 286: Edwards vs. Usman 3 - Prelims) (Português)
-https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6b102e42d6b969b421a499ee.m3u8
-#EXTSIZE:medium
-#EXTINF:-1 tvg-id="6b104f8acd3306fa74c561a0" tvg-logo="https://images.pluto.tv/episodes/6b104f8acd3306fa74c561a0/screenshot16_9_1796231113430.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="UFC Arábia Saudita - Dia 5  no Paramount+" content-type="video",313: Mairon Santos vs. Francis Marshall Prelims (Português)
-https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6b104f8acd3306fa74c561a0.m3u8
-#EXTSIZE:medium
-#EXTINF:-1 tvg-id="6a886d93da71d9a75f51dfef" tvg-logo="https://images.pluto.tv/episodes/6a886d93da71d9a75f51dfef/screenshot16_9_1787325855451.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="UFC Arábia Saudita - Dia 5  no Paramount+" content-type="video",321: Umar Nurmagomedov vs. Mario Bautista Main Card (Português)
-https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6a886d93da71d9a75f51dfef.m3u8
-#EXTSIZE:medium
-#EXTINF:-1 tvg-id="6a3aee347918fece01fff6a4" tvg-logo="https://images.pluto.tv/episodes/6a3aee347918fece01fff6a4/screenshot16_9_1782246965766.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="UFC Arábia Saudita - Dia 5  no Paramount+" content-type="video",308: Shara Magomedov vs. Armen Petrosyan Main Card (Português)
-https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6a3aee347918fece01fff6a4.m3u8
-#EXTSIZE:medium
-#EXTINF:-1 tvg-id="69c537aaa5502149b7887076" tvg-logo="https://images.pluto.tv/episodes/69c537aaa5502149b7887076/screenshot16_9_1774532523727.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="UFC Arábia Saudita - Dia 5  no Paramount+" content-type="video",UFC 253: Israel Adesanya vs. Paulo Costa Main Card
-https://pluto-br-ssiptv.bepigaucho.workers.dev/play/69c537aaa5502149b7887076.m3u8
-#EXTSIZE:medium
-#EXTINF:-1 tvg-id="69cbda690fb375a670b46c1b" tvg-logo="https://images.pluto.tv/episodes/69cbda690fb375a670b46c1b/screenshot16_9_1774967401997.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="UFC Arábia Saudita - Dia 5  no Paramount+" content-type="video",305: Dricus Du Plessis vs. Israel Adesanya Main Card
-https://pluto-br-ssiptv.bepigaucho.workers.dev/play/69cbda690fb375a670b46c1b.m3u8
