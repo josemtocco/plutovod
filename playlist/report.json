@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-07T18:05:59.509Z",
+  "generatedAt": "2026-12-08T09:21:05.600Z",
   "country": "BR",
-  "total": 3627,
-  "categories": 68,
-  "added": 0,
-  "kept": 3627,
-  "pending": 0,
-  "removed": 7
+  "total": 3633,
+  "categories": 69,
+  "added": 6,
+  "kept": 3625,
+  "pending": 2,
+  "removed": 0
 }
