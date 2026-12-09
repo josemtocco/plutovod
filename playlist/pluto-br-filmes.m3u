@@ -2632,11 +2632,11 @@ https://pluto-br-ssiptv.bepigaucho.workers.dev/play/639c9e791f9a4e001389ddda.m3u
 #EXTINF:-1 tvg-id="5fa15a9588d408001aa8f368" tvg-logo="https://images.pluto.tv/episodes/5fa15a9588d408001aa8f368/screenshot16_9_1769805365156.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Terror" content-type="video",A Segunda Visão
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5fa15a9588d408001aa8f368.m3u8
 #EXTSIZE:medium
-#EXTINF:-1 tvg-id="6399d2af8ba71d0013e46116" tvg-logo="https://images.pluto.tv/episodes/6399d2af8ba71d0013e46116/screenshot16_9.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Terror" content-type="video",Cabana da Possessão
-https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6399d2af8ba71d0013e46116.m3u8
-#EXTSIZE:medium
 #EXTINF:-1 tvg-id="62cc32964f12bb0013663e81" tvg-logo="https://images.pluto.tv/episodes/62cc32964f12bb0013663e81/screenshot16_9_1769800499760.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Terror" content-type="video",Reality da Morte
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/62cc32964f12bb0013663e81.m3u8
+#EXTSIZE:medium
+#EXTINF:-1 tvg-id="6399d2af8ba71d0013e46116" tvg-logo="https://images.pluto.tv/episodes/6399d2af8ba71d0013e46116/screenshot16_9.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Terror" content-type="video",Cabana da Possessão
+https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6399d2af8ba71d0013e46116.m3u8
 #EXTSIZE:medium
 #EXTINF:-1 tvg-id="62bee8d0c7b29600144d2dae" tvg-logo="https://images.pluto.tv/episodes/62bee8d0c7b29600144d2dae/screenshot16_9_1769797443737.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Terror" content-type="video",Olhos de Criança
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/62bee8d0c7b29600144d2dae.m3u8
@@ -7080,9 +7080,6 @@ https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5fd8c9fced4edc001b0002b7.m3u
 #EXTSIZE:medium
 #EXTINF:-1 tvg-id="60b1034a6cf5f8001af2bfcd" tvg-logo="https://images.pluto.tv/episodes/60b1034a6cf5f8001af2bfcd/screenshot16_9.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Família" content-type="video",Juntos por um Sonho
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/60b1034a6cf5f8001af2bfcd.m3u8
-#EXTSIZE:medium
-#EXTINF:-1 tvg-id="62f5656c51b268001a98cc7c" tvg-logo="https://images.pluto.tv/episodes/62f5656c51b268001a98cc7c/screenshot16_9_1769806442320.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Família" content-type="video",Uma Grande Amizade
-https://pluto-br-ssiptv.bepigaucho.workers.dev/play/62f5656c51b268001a98cc7c.m3u8
 #EXTSIZE:medium
 #EXTINF:-1 tvg-id="5fa15a9288d408001aa8f2fb" tvg-logo="https://images.pluto.tv/episodes/5fa15a9288d408001aa8f2fb/screenshot16_9_1769805365135.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Família" content-type="video",Tempo de mudança
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5fa15a9288d408001aa8f2fb.m3u8
