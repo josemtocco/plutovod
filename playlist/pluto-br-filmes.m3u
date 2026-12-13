@@ -2599,9 +2599,6 @@ https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5f6a15c107ce43001305d4ec.m3u
 #EXTINF:-1 tvg-id="5fa15a5c88d408001aa8ed9b" tvg-logo="https://images.pluto.tv/episodes/5fa15a5c88d408001aa8ed9b/screenshot16_9_1769799963836.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Terror" content-type="video",Os Desaparecidos
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5fa15a5c88d408001aa8ed9b.m3u8
 #EXTSIZE:medium
-#EXTINF:-1 tvg-id="5fd23e142fd74a0014ced4b2" tvg-logo="https://images.pluto.tv/episodes/5fd23e142fd74a0014ced4b2/screenshot16_9.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Terror" content-type="video",Classroom 6: A Sala do Mal
-https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5fd23e142fd74a0014ced4b2.m3u8
-#EXTSIZE:medium
 #EXTINF:-1 tvg-id="5fa15a7b88d408001aa8f081" tvg-logo="https://images.pluto.tv/episodes/5fa15a7b88d408001aa8f081/screenshot16_9_1769801527488.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Terror" content-type="video",Uma Noite Maldita
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5fa15a7b88d408001aa8f081.m3u8
 #EXTSIZE:medium
@@ -9466,6 +9463,9 @@ https://pluto-br-ssiptv.bepigaucho.workers.dev/play/65a160ad954dcc0014e1a4d4.m3u
 #EXTINF:-1 tvg-id="65a160b0954dcc0014e1a5d8" tvg-logo="https://images.pluto.tv/episodes/65a160b0954dcc0014e1a5d8/screenshot16_9.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Coleção Patati Patatá" content-type="video",Patatoons
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/65a160b0954dcc0014e1a5d8.m3u8
 #EXTSIZE:medium
+#EXTINF:-1 tvg-id="6adb73a47102b85b8273758a" tvg-logo="https://images.pluto.tv/episodes/6adb73a47102b85b8273758a/screenshot16_9_1794506766401.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Dramas de Guerra" content-type="video",13 Horas: Os Soldados Secretos de Benghazi
+https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6adb73a47102b85b8273758a.m3u8
+#EXTSIZE:medium
 #EXTINF:-1 tvg-id="6aac0075ed186c2c85446730" tvg-logo="https://images.pluto.tv/episodes/6aac0075ed186c2c85446730/screenshot16_9_1789657207660.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Dramas de Guerra" content-type="video",Um Dia Perfeito
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6aac0075ed186c2c85446730.m3u8
 #EXTSIZE:medium
@@ -9925,11 +9925,11 @@ https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6124e921e347810013280575.m3u
 #EXTINF:-1 tvg-id="5ff35879042d2a001a20ae95" tvg-logo="https://images.pluto.tv/episodes/5ff35879042d2a001a20ae95/screenshot16_9_1769798528829.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Era de Ouro do Cinema" content-type="video",O Demônio da Algéria
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5ff35879042d2a001a20ae95.m3u8
 #EXTSIZE:medium
-#EXTINF:-1 tvg-id="602e955f558c290014f902bb" tvg-logo="https://images.pluto.tv/episodes/602e955f558c290014f902bb/screenshot16_9.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Era de Ouro do Cinema" content-type="video",O Lobisomem
-https://pluto-br-ssiptv.bepigaucho.workers.dev/play/602e955f558c290014f902bb.m3u8
-#EXTSIZE:medium
 #EXTINF:-1 tvg-id="602e9561558c290014f902e9" tvg-logo="https://images.pluto.tv/episodes/602e9561558c290014f902e9/screenshot16_9_1769822642063.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Era de Ouro do Cinema" content-type="video",O Diabo Branco
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/602e9561558c290014f902e9.m3u8
+#EXTSIZE:medium
+#EXTINF:-1 tvg-id="602e955f558c290014f902bb" tvg-logo="https://images.pluto.tv/episodes/602e955f558c290014f902bb/screenshot16_9.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Era de Ouro do Cinema" content-type="video",O Lobisomem
+https://pluto-br-ssiptv.bepigaucho.workers.dev/play/602e955f558c290014f902bb.m3u8
 #EXTSIZE:medium
 #EXTINF:-1 tvg-id="602e9579558c290014f9051f" tvg-logo="https://images.pluto.tv/episodes/602e9579558c290014f9051f/screenshot16_9.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Era de Ouro do Cinema" content-type="video",O Mundo Odeia-me
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/602e9579558c290014f9051f.m3u8
@@ -10681,20 +10681,20 @@ https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6a0b61b103fc89878f378fdf.m3u
 #EXTINF:-1 tvg-id="69a98c6a0fb375a670cce258" tvg-logo="https://images.pluto.tv/episodes/69a98c6a0fb375a670cce258/screenshot16_9_1772719211218.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Esquenta UFC 335 - Dia 12  no Paramount+" content-type="video",317: Ilia Topuria vs. Charles Oliveira Main Card
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/69a98c6a0fb375a670cce258.m3u8
 #EXTSIZE:medium
-#EXTINF:-1 tvg-id="69a98c670fb375a670cc6ffd" tvg-logo="https://images.pluto.tv/episodes/69a98c670fb375a670cc6ffd/screenshot16_9_1772719208380.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Esquenta UFC 335 - Dia 12  no Paramount+" content-type="video",UFC 289: Charles Oliveira vs. Beneil Dariush
-https://pluto-br-ssiptv.bepigaucho.workers.dev/play/69a98c670fb375a670cc6ffd.m3u8
-#EXTSIZE:medium
 #EXTINF:-1 tvg-id="6b118af8d6b969b421bccdd4" tvg-logo="https://images.pluto.tv/episodes/6b118af8d6b969b421bccdd4/screenshot16_9_1796311806545.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Esquenta UFC 335 - Dia 12  no Paramount+" content-type="video",320: Alex Pereira vs. Magomed Ankalaev Main Card (Português)
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6b118af8d6b969b421bccdd4.m3u8
 #EXTSIZE:medium
-#EXTINF:-1 tvg-id="6a5e3524e65bfef07bf6c034" tvg-logo="https://images.pluto.tv/episodes/6a5e3524e65bfef07bf6c034/screenshot16_9_1784558925096.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Esquenta UFC 335 - Dia 12  no Paramount+" content-type="video",313: Alex Pereira vs. Magomed Ankalaev Main Card (Português)
-https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6a5e3524e65bfef07bf6c034.m3u8
+#EXTINF:-1 tvg-id="69a98c670fb375a670cc6ffd" tvg-logo="https://images.pluto.tv/episodes/69a98c670fb375a670cc6ffd/screenshot16_9_1772719208380.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Esquenta UFC 335 - Dia 12  no Paramount+" content-type="video",UFC 289: Charles Oliveira vs. Beneil Dariush
+https://pluto-br-ssiptv.bepigaucho.workers.dev/play/69a98c670fb375a670cc6ffd.m3u8
 #EXTSIZE:medium
 #EXTINF:-1 tvg-id="6b118998e94c65a6a1ab887d" tvg-logo="https://images.pluto.tv/episodes/6b118998e94c65a6a1ab887d/screenshot16_9_1796311449693.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Esquenta UFC 335 - Dia 12  no Paramount+" content-type="video",314: Alexander Volkanovski vs. Diego Lopes Main Card (Português)
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6b118998e94c65a6a1ab887d.m3u8
 #EXTSIZE:medium
 #EXTINF:-1 tvg-id="6b118c66d5079bdc5e3eaab0" tvg-logo="https://images.pluto.tv/episodes/6b118c66d5079bdc5e3eaab0/screenshot16_9_1796312167613.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Esquenta UFC 335 - Dia 12  no Paramount+" content-type="video",Sergei Pavlovich vs. Tom Aspinall (UFC 295: Prochazka vs. Pereira - Main Card) (Português)
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6b118c66d5079bdc5e3eaab0.m3u8
+#EXTSIZE:medium
+#EXTINF:-1 tvg-id="6a5e3524e65bfef07bf6c034" tvg-logo="https://images.pluto.tv/episodes/6a5e3524e65bfef07bf6c034/screenshot16_9_1784558925096.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Esquenta UFC 335 - Dia 12  no Paramount+" content-type="video",313: Alex Pereira vs. Magomed Ankalaev Main Card (Português)
+https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6a5e3524e65bfef07bf6c034.m3u8
 #EXTSIZE:medium
 #EXTINF:-1 tvg-id="6a8899297a5624e68d9e4916" tvg-logo="https://images.pluto.tv/episodes/6a8899297a5624e68d9e4916/screenshot16_9_1790356106386.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Jornada nas Estrelas" content-type="video",Star Trek
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6a8899297a5624e68d9e4916.m3u8
