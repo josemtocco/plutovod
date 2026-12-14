@@ -3685,6 +3685,9 @@ https://pluto-br-ssiptv.bepigaucho.workers.dev/play/62bf03cc3071460013d6c599.m3u
 #EXTINF:-1 tvg-id="5fd8c9fced4edc001b0002b7" tvg-logo="https://images.pluto.tv/episodes/5fd8c9fced4edc001b0002b7/screenshot16_9_1769819402359.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Filmes Aventura" content-type="video",Os Meninos Voadores
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5fd8c9fced4edc001b0002b7.m3u8
 #EXTSIZE:medium
+#EXTINF:-1 tvg-id="6adb794aa586c4b3c9cdacda" tvg-logo="https://images.pluto.tv/episodes/6adb794aa586c4b3c9cdacda/screenshot16_9_1794508202582.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Comédia" content-type="video",Um Jantar para Idiotas
+https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6adb794aa586c4b3c9cdacda.m3u8
+#EXTSIZE:medium
 #EXTINF:-1 tvg-id="6adbbcc14452050dd5e6db25" tvg-logo="https://images.pluto.tv/episodes/6adbbcc14452050dd5e6db25/screenshot16_9_1794508922080.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Comédia" content-type="video",EuroTrip - Passaporte para a Confusão
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6adbbcc14452050dd5e6db25.m3u8
 #EXTSIZE:medium
@@ -4086,6 +4089,9 @@ https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5fa15a3f1788de001ad5ad14.m3u
 #EXTSIZE:medium
 #EXTINF:-1 tvg-id="607f35273bbc1b001aee5b50" tvg-logo="https://images.pluto.tv/episodes/607f35273bbc1b001aee5b50/screenshot16_9_1770064579905.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Comédia" content-type="video",Paraíso: Em Busca da Felicidade
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/607f35273bbc1b001aee5b50.m3u8
+#EXTSIZE:medium
+#EXTINF:-1 tvg-id="6adb534ca586c4b3c9c59c83" tvg-logo="https://images.pluto.tv/episodes/6adb534ca586c4b3c9c59c83/screenshot16_9_1794502802944.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Comédia Romântica" content-type="video",Sexo sem Compromisso
+https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6adb534ca586c4b3c9c59c83.m3u8
 #EXTSIZE:medium
 #EXTINF:-1 tvg-id="6adb7671ed186c2c8515b677" tvg-logo="https://images.pluto.tv/episodes/6adb7671ed186c2c8515b677/screenshot16_9_1796412962232.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Comédia Romântica" content-type="video",As Patricinhas de Beverly Hills
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6adb7671ed186c2c8515b677.m3u8
@@ -9928,11 +9934,11 @@ https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6124e921e347810013280575.m3u
 #EXTINF:-1 tvg-id="5ff35879042d2a001a20ae95" tvg-logo="https://images.pluto.tv/episodes/5ff35879042d2a001a20ae95/screenshot16_9_1769798528829.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Era de Ouro do Cinema" content-type="video",O Demônio da Algéria
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5ff35879042d2a001a20ae95.m3u8
 #EXTSIZE:medium
-#EXTINF:-1 tvg-id="602e9561558c290014f902e9" tvg-logo="https://images.pluto.tv/episodes/602e9561558c290014f902e9/screenshot16_9_1769822642063.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Era de Ouro do Cinema" content-type="video",O Diabo Branco
-https://pluto-br-ssiptv.bepigaucho.workers.dev/play/602e9561558c290014f902e9.m3u8
-#EXTSIZE:medium
 #EXTINF:-1 tvg-id="602e955f558c290014f902bb" tvg-logo="https://images.pluto.tv/episodes/602e955f558c290014f902bb/screenshot16_9.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Era de Ouro do Cinema" content-type="video",O Lobisomem
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/602e955f558c290014f902bb.m3u8
+#EXTSIZE:medium
+#EXTINF:-1 tvg-id="602e9561558c290014f902e9" tvg-logo="https://images.pluto.tv/episodes/602e9561558c290014f902e9/screenshot16_9_1769822642063.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Era de Ouro do Cinema" content-type="video",O Diabo Branco
+https://pluto-br-ssiptv.bepigaucho.workers.dev/play/602e9561558c290014f902e9.m3u8
 #EXTSIZE:medium
 #EXTINF:-1 tvg-id="602e9579558c290014f9051f" tvg-logo="https://images.pluto.tv/episodes/602e9579558c290014f9051f/screenshot16_9.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Era de Ouro do Cinema" content-type="video",O Mundo Odeia-me
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/602e9579558c290014f9051f.m3u8
