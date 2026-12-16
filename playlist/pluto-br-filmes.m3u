@@ -2413,14 +2413,14 @@ https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5fa15abf88d408001aa8f7b9.m3u
 #EXTINF:-1 tvg-id="63bf1812d576210013055dc6" tvg-logo="https://images.pluto.tv/episodes/63bf1812d576210013055dc6/screenshot16_9_1770060603112.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Terror" content-type="video",Gritos de Horror: O Renascimento
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/63bf1812d576210013055dc6.m3u8
 #EXTSIZE:medium
+#EXTINF:-1 tvg-id="6399d2af8ba71d0013e46116" tvg-logo="https://images.pluto.tv/episodes/6399d2af8ba71d0013e46116/screenshot16_9.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Terror" content-type="video",Cabana da Possessão
+https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6399d2af8ba71d0013e46116.m3u8
+#EXTSIZE:medium
 #EXTINF:-1 tvg-id="6310f32f37c5800013b6a070" tvg-logo="https://images.pluto.tv/episodes/6310f32f37c5800013b6a070/screenshot16_9.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Terror" content-type="video",Pânico Virtual
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6310f32f37c5800013b6a070.m3u8
 #EXTSIZE:medium
 #EXTINF:-1 tvg-id="603fb51e05d744001a21f9db" tvg-logo="https://images.pluto.tv/episodes/603fb51e05d744001a21f9db/screenshot16_9_1770061322167.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Terror" content-type="video",Megalodon
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/603fb51e05d744001a21f9db.m3u8
-#EXTSIZE:medium
-#EXTINF:-1 tvg-id="6399d2af8ba71d0013e46116" tvg-logo="https://images.pluto.tv/episodes/6399d2af8ba71d0013e46116/screenshot16_9.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Terror" content-type="video",Cabana da Possessão
-https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6399d2af8ba71d0013e46116.m3u8
 #EXTSIZE:medium
 #EXTINF:-1 tvg-id="62b9eab2c4eb8f00140cb723" tvg-logo="https://images.pluto.tv/episodes/62b9eab2c4eb8f00140cb723/screenshot16_9_1769819405222.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Terror" content-type="video",Terror Profundo
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/62b9eab2c4eb8f00140cb723.m3u8
@@ -2607,9 +2607,6 @@ https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5fd23e142fd74a0014ced4b2.m3u
 #EXTSIZE:medium
 #EXTINF:-1 tvg-id="5fa15a8e88d408001aa8f287" tvg-logo="https://images.pluto.tv/episodes/5fa15a8e88d408001aa8f287/screenshot16_9_1769802122050.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Terror" content-type="video",Ring 0: O chamado
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5fa15a8e88d408001aa8f287.m3u8
-#EXTSIZE:medium
-#EXTINF:-1 tvg-id="600050b9375b54001a324397" tvg-logo="https://images.pluto.tv/episodes/600050b9375b54001a324397/screenshot16_9_1769714282806.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Terror" content-type="video",Adaline: A Exorcisada
-https://pluto-br-ssiptv.bepigaucho.workers.dev/play/600050b9375b54001a324397.m3u8
 #EXTSIZE:medium
 #EXTINF:-1 tvg-id="5fa15a9088d408001aa8f2c1" tvg-logo="https://images.pluto.tv/episodes/5fa15a9088d408001aa8f2c1/screenshot16_9.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Terror" content-type="video",Ring 2
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5fa15a9088d408001aa8f2c1.m3u8
@@ -3312,9 +3309,6 @@ https://pluto-br-ssiptv.bepigaucho.workers.dev/play/626839c3baa39e0013e50f74.m3u
 #EXTSIZE:medium
 #EXTINF:-1 tvg-id="66228859a9f2d20013c9f8a7" tvg-logo="https://images.pluto.tv/episodes/66228859a9f2d20013c9f8a7/screenshot16_9_1769714341990.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Ficção Científica" content-type="video",Hotel Dinossauro 2
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/66228859a9f2d20013c9f8a7.m3u8
-#EXTSIZE:medium
-#EXTINF:-1 tvg-id="6005d9c2625ab0001ad61b79" tvg-logo="https://images.pluto.tv/episodes/6005d9c2625ab0001ad61b79/screenshot16_9_1769800323244.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Ficção Científica" content-type="video",Guerra de desastres: Tsunami X Terremoto
-https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6005d9c2625ab0001ad61b79.m3u8
 #EXTSIZE:medium
 #EXTINF:-1 tvg-id="62682c71bacbfb0013c498fa" tvg-logo="https://images.pluto.tv/episodes/62682c71bacbfb0013c498fa/screenshot16_9.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Ficção Científica" content-type="video",Morcegos
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/62682c71bacbfb0013c498fa.m3u8
@@ -4414,6 +4408,9 @@ https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5f85b828740902001a952363.m3u
 #EXTINF:-1 tvg-id="60b68bcd2eecb3001af88704" tvg-logo="https://images.pluto.tv/episodes/60b68bcd2eecb3001af88704/screenshot16_9.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Comédia Romântica" content-type="video",Dormindo Com As Outras Pessoas
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/60b68bcd2eecb3001af88704.m3u8
 #EXTSIZE:medium
+#EXTINF:-1 tvg-id="6ae205807102b85b82244548" tvg-logo="https://images.pluto.tv/episodes/6ae205807102b85b82244548/screenshot16_9_1793197444845.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Romance" content-type="video",Charly
+https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6ae205807102b85b82244548.m3u8
+#EXTSIZE:medium
 #EXTINF:-1 tvg-id="6aac19c1ef1ef94779d953aa" tvg-logo="https://images.pluto.tv/episodes/6aac19c1ef1ef94779d953aa/screenshot16_9_1789665481416.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Romance" content-type="video",Amor Sem Escalas
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6aac19c1ef1ef94779d953aa.m3u8
 #EXTSIZE:medium
@@ -4555,7 +4552,7 @@ https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6751ea223b8ac60013c60f90.m3u
 #EXTINF:-1 tvg-id="60de32d35a9cc000136e5570" tvg-logo="https://images.pluto.tv/episodes/60de32d35a9cc000136e5570/screenshot16_9_1786022641820.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Romance" content-type="video",Proposta Indecente
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/60de32d35a9cc000136e5570.m3u8
 #EXTSIZE:medium
-#EXTINF:-1 tvg-id="600ae57fce98800013ec4fa4" tvg-logo="https://images.pluto.tv/episodes/600ae57fce98800013ec4fa4/screenshot16_9_1780317361768.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Romance" content-type="video",A Força do Destino
+#EXTINF:-1 tvg-id="600ae57fce98800013ec4fa4" tvg-logo="https://images.pluto.tv/episodes/600ae57fce98800013ec4fa4/screenshot16_9_1797369484673.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Romance" content-type="video",A Força do Destino
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/600ae57fce98800013ec4fa4.m3u8
 #EXTSIZE:medium
 #EXTINF:-1 tvg-id="5f8706cc07ce430013083eb9" tvg-logo="https://images.pluto.tv/episodes/5f8706cc07ce430013083eb9/screenshot16_9_1784722685548.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Romance" content-type="video",Garotas Inocentes
@@ -4590,6 +4587,9 @@ https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6751cb413b8ac60013c5daf4.m3u
 #EXTSIZE:medium
 #EXTINF:-1 tvg-id="66bf7bbe61ac5000146f591d" tvg-logo="https://images.pluto.tv/episodes/66bf7bbe61ac5000146f591d/screenshot16_9_1793394004688.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Romance" content-type="video",A Arte de Se Apaixonar
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/66bf7bbe61ac5000146f591d.m3u8
+#EXTSIZE:medium
+#EXTINF:-1 tvg-id="5ff5ff4053618600131fef0a" tvg-logo="https://images.pluto.tv/episodes/5ff5ff4053618600131fef0a/screenshot16_9_1797369121478.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Romance" content-type="video",O Lenço Amarelo
+https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5ff5ff4053618600131fef0a.m3u8
 #EXTSIZE:medium
 #EXTINF:-1 tvg-id="60b68bcb2eecb3001af886ca" tvg-logo="https://images.pluto.tv/episodes/60b68bcb2eecb3001af886ca/screenshot16_9.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Romance" content-type="video",Encalhados
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/60b68bcb2eecb3001af886ca.m3u8
@@ -5182,6 +5182,9 @@ https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5fbe7da1bb848f0013e6504c.m3u
 #EXTINF:-1 tvg-id="5f85f582377682001a588700" tvg-logo="https://images.pluto.tv/episodes/5f85f582377682001a588700/screenshot16_9.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Drama" content-type="video",Quebrando Todas as Regras
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5f85f582377682001a588700.m3u8
 #EXTSIZE:medium
+#EXTINF:-1 tvg-id="5ff5ff4053618600131fef0a" tvg-logo="https://images.pluto.tv/episodes/5ff5ff4053618600131fef0a/screenshot16_9_1797369121478.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Drama" content-type="video",O Lenço Amarelo
+https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5ff5ff4053618600131fef0a.m3u8
+#EXTSIZE:medium
 #EXTINF:-1 tvg-id="5f85f57d377682001a588690" tvg-logo="https://images.pluto.tv/episodes/5f85f57d377682001a588690/screenshot16_9_1769793854910.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Drama" content-type="video",Rainha do Mundo
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5f85f57d377682001a588690.m3u8
 #EXTSIZE:medium
@@ -5236,14 +5239,14 @@ https://pluto-br-ssiptv.bepigaucho.workers.dev/play/60a418e6d9b0ce0014e6bf47.m3u
 #EXTINF:-1 tvg-id="604b9233b2b870001a05f716" tvg-logo="https://images.pluto.tv/episodes/604b9233b2b870001a05f716/screenshot16_9.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Drama" content-type="video",O Último Guarda-Costas
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/604b9233b2b870001a05f716.m3u8
 #EXTSIZE:medium
+#EXTINF:-1 tvg-id="6352c7b053321600133f9249" tvg-logo="https://images.pluto.tv/episodes/6352c7b053321600133f9249/screenshot16_9_1769730122566.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Drama" content-type="video",Sem evidências
+https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6352c7b053321600133f9249.m3u8
+#EXTSIZE:medium
 #EXTINF:-1 tvg-id="5fa9b3169d991c001a9cea3b" tvg-logo="https://images.pluto.tv/episodes/5fa9b3169d991c001a9cea3b/screenshot16_9_1769799602637.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Drama" content-type="video",Tráfico de Mulheres
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5fa9b3169d991c001a9cea3b.m3u8
 #EXTSIZE:medium
 #EXTINF:-1 tvg-id="60073f1a72b3e1001a664baf" tvg-logo="https://images.pluto.tv/episodes/60073f1a72b3e1001a664baf/screenshot16_9_1769718961471.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Drama" content-type="video",O 30° Dia
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/60073f1a72b3e1001a664baf.m3u8
-#EXTSIZE:medium
-#EXTINF:-1 tvg-id="6352c7b053321600133f9249" tvg-logo="https://images.pluto.tv/episodes/6352c7b053321600133f9249/screenshot16_9_1769730122566.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Drama" content-type="video",Sem evidências
-https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6352c7b053321600133f9249.m3u8
 #EXTSIZE:medium
 #EXTINF:-1 tvg-id="62b9eaa9c4eb8f00140cb6a9" tvg-logo="https://images.pluto.tv/episodes/62b9eaa9c4eb8f00140cb6a9/screenshot16_9_1769819403833.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Drama" content-type="video",Em Busca de um Assassino
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/62b9eaa9c4eb8f00140cb6a9.m3u8
@@ -5269,11 +5272,11 @@ https://pluto-br-ssiptv.bepigaucho.workers.dev/play/63bf0e3ee83c9500139c8c08.m3u
 #EXTINF:-1 tvg-id="63aef1b186acfd001364d9cc" tvg-logo="https://images.pluto.tv/episodes/63aef1b186acfd001364d9cc/screenshot16_9_1770059522919.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Drama" content-type="video",O caminho da liberdade
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/63aef1b186acfd001364d9cc.m3u8
 #EXTSIZE:medium
-#EXTINF:-1 tvg-id="66f57f68af99a50013aeb8af" tvg-logo="https://images.pluto.tv/episodes/66f57f68af99a50013aeb8af/screenshot16_9_1770058081908.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Drama" content-type="video",O Fim da Verdade
-https://pluto-br-ssiptv.bepigaucho.workers.dev/play/66f57f68af99a50013aeb8af.m3u8
-#EXTSIZE:medium
 #EXTINF:-1 tvg-id="63690f68fc0c0b0013b39622" tvg-logo="https://images.pluto.tv/episodes/63690f68fc0c0b0013b39622/screenshot16_9_1769723642102.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Drama" content-type="video",Mundo adulto
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/63690f68fc0c0b0013b39622.m3u8
+#EXTSIZE:medium
+#EXTINF:-1 tvg-id="66f57f68af99a50013aeb8af" tvg-logo="https://images.pluto.tv/episodes/66f57f68af99a50013aeb8af/screenshot16_9_1770058081908.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Drama" content-type="video",O Fim da Verdade
+https://pluto-br-ssiptv.bepigaucho.workers.dev/play/66f57f68af99a50013aeb8af.m3u8
 #EXTSIZE:medium
 #EXTINF:-1 tvg-id="5f85f55f377682001a588486" tvg-logo="https://images.pluto.tv/episodes/5f85f55f377682001a588486/screenshot16_9_1769649843502.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Drama" content-type="video",Uma Manhã Com Velvet
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5f85f55f377682001a588486.m3u8
@@ -6151,7 +6154,7 @@ https://pluto-br-ssiptv.bepigaucho.workers.dev/play/600ae7fc2816a5001aa145d0.m3u
 #EXTINF:-1 tvg-id="6323206ae2125200134d6da0" tvg-logo="https://images.pluto.tv/episodes/6323206ae2125200134d6da0/screenshot16_9_1777664162549.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Clássicos" content-type="video",Apertem os Cintos o Piloto Sumiu - 2ª Parte
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6323206ae2125200134d6da0.m3u8
 #EXTSIZE:medium
-#EXTINF:-1 tvg-id="600ae57fce98800013ec4fa4" tvg-logo="https://images.pluto.tv/episodes/600ae57fce98800013ec4fa4/screenshot16_9_1780317361768.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Clássicos" content-type="video",A Força do Destino
+#EXTINF:-1 tvg-id="600ae57fce98800013ec4fa4" tvg-logo="https://images.pluto.tv/episodes/600ae57fce98800013ec4fa4/screenshot16_9_1797369484673.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Clássicos" content-type="video",A Força do Destino
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/600ae57fce98800013ec4fa4.m3u8
 #EXTSIZE:medium
 #EXTINF:-1 tvg-id="6751ac4fe07f2800134d530f" tvg-logo="https://images.pluto.tv/episodes/6751ac4fe07f2800134d530f/screenshot16_9_1769724361802.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Clássicos" content-type="video",O Justiceiro
@@ -8506,9 +8509,6 @@ https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5f6a15cc07ce43001305d639.m3u
 #EXTINF:-1 tvg-id="639c9e7f1f9a4e001389df02" tvg-logo="https://images.pluto.tv/episodes/639c9e7f1f9a4e001389df02/screenshot16_9_1769819043797.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Só Legendados" content-type="video",Debug: O Mal Não Pode Ser Deletado
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/639c9e7f1f9a4e001389df02.m3u8
 #EXTSIZE:medium
-#EXTINF:-1 tvg-id="600050b9375b54001a324397" tvg-logo="https://images.pluto.tv/episodes/600050b9375b54001a324397/screenshot16_9_1769714282806.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Só Legendados" content-type="video",Adaline: A Exorcisada
-https://pluto-br-ssiptv.bepigaucho.workers.dev/play/600050b9375b54001a324397.m3u8
-#EXTSIZE:medium
 #EXTINF:-1 tvg-id="60e3197dd2539c0013457971" tvg-logo="https://images.pluto.tv/episodes/60e3197dd2539c0013457971/screenshot16_9.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Só Legendados" content-type="video",Sweet Taste Of Souls
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/60e3197dd2539c0013457971.m3u8
 #EXTSIZE:medium
@@ -8532,9 +8532,6 @@ https://pluto-br-ssiptv.bepigaucho.workers.dev/play/60c7b88028f1d30013ec612b.m3u
 #EXTSIZE:medium
 #EXTINF:-1 tvg-id="5fa15a3f1788de001ad5ad14" tvg-logo="https://images.pluto.tv/episodes/5fa15a3f1788de001ad5ad14/screenshot16_9_1769799962361.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Só Legendados" content-type="video",A Garota Perfeita
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5fa15a3f1788de001ad5ad14.m3u8
-#EXTSIZE:medium
-#EXTINF:-1 tvg-id="6005d9c2625ab0001ad61b79" tvg-logo="https://images.pluto.tv/episodes/6005d9c2625ab0001ad61b79/screenshot16_9_1769800323244.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Só Legendados" content-type="video",Guerra de desastres: Tsunami X Terremoto
-https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6005d9c2625ab0001ad61b79.m3u8
 #EXTSIZE:medium
 #EXTINF:-1 tvg-id="60b68beb2eecb3001af8889a" tvg-logo="https://images.pluto.tv/episodes/60b68beb2eecb3001af8889a/screenshot16_9_1769805722340.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Só Legendados" content-type="video",Grandes Esperanças
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/60b68beb2eecb3001af8889a.m3u8
@@ -10881,12 +10878,3 @@ https://pluto-br-ssiptv.bepigaucho.workers.dev/play/60589eb38fe583001a4d0edb.m3u
 #EXTSIZE:medium
 #EXTINF:-1 tvg-id="60589eb98fe583001a4d0f11" tvg-logo="https://images.pluto.tv/episodes/60589eb98fe583001a4d0f11/screenshot16_9_1769719322289.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Franquia Sexta-Feira 13" content-type="video",Sexta-Feira 13 - Parte 8: Jason Ataca Nova York
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/60589eb98fe583001a4d0f11.m3u8
-#EXTSIZE:medium
-#EXTINF:-1 tvg-id="6b118af8d6b969b421bccdd4" tvg-logo="https://images.pluto.tv/episodes/6b118af8d6b969b421bccdd4/screenshot16_9_1796311806545.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Esquenta UFC 335 - Dia 12  no Paramount+" content-type="video",320: Alex Pereira vs. Magomed Ankalaev Main Card (Português)
-https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6b118af8d6b969b421bccdd4.m3u8
-#EXTSIZE:medium
-#EXTINF:-1 tvg-id="6b118998e94c65a6a1ab887d" tvg-logo="https://images.pluto.tv/episodes/6b118998e94c65a6a1ab887d/screenshot16_9_1796311449693.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Esquenta UFC 335 - Dia 12  no Paramount+" content-type="video",314: Alexander Volkanovski vs. Diego Lopes Main Card (Português)
-https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6b118998e94c65a6a1ab887d.m3u8
-#EXTSIZE:medium
-#EXTINF:-1 tvg-id="6b118c66d5079bdc5e3eaab0" tvg-logo="https://images.pluto.tv/episodes/6b118c66d5079bdc5e3eaab0/screenshot16_9_1796312167613.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Esquenta UFC 335 - Dia 12  no Paramount+" content-type="video",Sergei Pavlovich vs. Tom Aspinall (UFC 295: Prochazka vs. Pereira - Main Card) (Português)
-https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6b118c66d5079bdc5e3eaab0.m3u8
