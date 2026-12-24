@@ -7576,6 +7576,9 @@ https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6ae3a021ed186c2c85d6d775.m3u
 #EXTINF:-1 tvg-id="6ae363b0ed186c2c857af065" tvg-logo="https://images.pluto.tv/episodes/6ae363b0ed186c2c857af065/screenshot16_9_1793287090269.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="No clima natalino" content-type="video",Um Natal para Saborear
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6ae363b0ed186c2c857af065.m3u8
 #EXTSIZE:medium
+#EXTINF:-1 tvg-id="6aad51f1ef1ef94779b12588" tvg-logo="https://images.pluto.tv/episodes/6aad51f1ef1ef94779b12588/screenshot16_9_1789743602119.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="No clima natalino" content-type="video",Um Natal Mágico
+https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6aad51f1ef1ef94779b12588.m3u8
+#EXTSIZE:medium
 #EXTINF:-1 tvg-id="6ae361c9eb2f8545554e683e" tvg-logo="https://images.pluto.tv/episodes/6ae361c9eb2f8545554e683e/screenshot16_9_1797540853083.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="No clima natalino" content-type="video",Natal em Washington
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6ae361c9eb2f8545554e683e.m3u8
 #EXTSIZE:medium
