@@ -316,7 +316,7 @@ https://pluto-br-ssiptv.bepigaucho.workers.dev/play/673f3e6f882f6d0013cbeac6.m3u
 #EXTINF:-1 tvg-id="6336f4f9b2e75600132ab71a" tvg-logo="https://images.pluto.tv/episodes/6336f4f9b2e75600132ab71a/screenshot16_9_1769730481362.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Ação" content-type="video",O Defensor
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/6336f4f9b2e75600132ab71a.m3u8
 #EXTSIZE:medium
-#EXTINF:-1 tvg-id="5f996ee7fdb601001af04f02" tvg-logo="https://images.pluto.tv/episodes/5f996ee7fdb601001af04f02/screenshot16_9.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Ação" content-type="video",Carga Explosiva 3
+#EXTINF:-1 tvg-id="5f996ee7fdb601001af04f02" tvg-logo="https://images.pluto.tv/episodes/5f996ee7fdb601001af04f02/screenshot16_9_1798541285126.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Ação" content-type="video",Carga Explosiva 3
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5f996ee7fdb601001af04f02.m3u8
 #EXTSIZE:medium
 #EXTINF:-1 tvg-id="64ef489ae675cb001363c273" tvg-logo="https://images.pluto.tv/episodes/64ef489ae675cb001363c273/screenshot16_9_1777955041430.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Ação" content-type="video",Jogo Assassino
@@ -835,7 +835,7 @@ https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5f85f547377682001a5882e8.m3u
 #EXTINF:-1 tvg-id="62f3bf8842b796001bbf175e" tvg-logo="https://images.pluto.tv/episodes/62f3bf8842b796001bbf175e/screenshot16_9.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Estrelas de Ação" content-type="video",Ruas Em Guerra
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/62f3bf8842b796001bbf175e.m3u8
 #EXTSIZE:medium
-#EXTINF:-1 tvg-id="5f996ee7fdb601001af04f02" tvg-logo="https://images.pluto.tv/episodes/5f996ee7fdb601001af04f02/screenshot16_9.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Estrelas de Ação" content-type="video",Carga Explosiva 3
+#EXTINF:-1 tvg-id="5f996ee7fdb601001af04f02" tvg-logo="https://images.pluto.tv/episodes/5f996ee7fdb601001af04f02/screenshot16_9_1798541285126.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Estrelas de Ação" content-type="video",Carga Explosiva 3
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5f996ee7fdb601001af04f02.m3u8
 #EXTSIZE:medium
 #EXTINF:-1 tvg-id="5f85f54c377682001a588360" tvg-logo="https://images.pluto.tv/episodes/5f85f54c377682001a588360/screenshot16_9_1784723047331.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Estrelas de Ação" content-type="video",Redenção
@@ -2613,6 +2613,9 @@ https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5fa15a5c88d408001aa8ed9b.m3u
 #EXTSIZE:medium
 #EXTINF:-1 tvg-id="5fa15a7b88d408001aa8f081" tvg-logo="https://images.pluto.tv/episodes/5fa15a7b88d408001aa8f081/screenshot16_9_1769801527488.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Terror" content-type="video",Uma Noite Maldita
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5fa15a7b88d408001aa8f081.m3u8
+#EXTSIZE:medium
+#EXTINF:-1 tvg-id="5fd23e142fd74a0014ced4b2" tvg-logo="https://images.pluto.tv/episodes/5fd23e142fd74a0014ced4b2/screenshot16_9.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Terror" content-type="video",Classroom 6: A Sala do Mal
+https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5fd23e142fd74a0014ced4b2.m3u8
 #EXTSIZE:medium
 #EXTINF:-1 tvg-id="5fa15a8e88d408001aa8f287" tvg-logo="https://images.pluto.tv/episodes/5fa15a8e88d408001aa8f287/screenshot16_9_1769802122050.jpg?fill=blur&fit=fill&fm=jpg&h=540&q=75&w=960" group-title="Cine Terror" content-type="video",Ring 0: O chamado
 https://pluto-br-ssiptv.bepigaucho.workers.dev/play/5fa15a8e88d408001aa8f287.m3u8
